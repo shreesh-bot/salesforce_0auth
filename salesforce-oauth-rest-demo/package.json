@@ -1,0 +1,22 @@
+{
+  "name": "salesforce-oauth-rest-demo",
+  "version": "1.0.0",
+  "description": "Minimal Node.js demo for Salesforce External Client App OAuth and REST API calls.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "client-credentials": "node client-credentials.js",
+    "check": "node --check server.js && node --check client-credentials.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "salesforce",
+    "oauth",
+    "rest-api",
+    "external-client-app"
+  ],
+  "license": "MIT"
+}
